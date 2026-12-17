@@ -240,7 +240,7 @@ The Support / Customer Success Representative represents operational experience 
 - Shorten feedback loops from customers to the delivery team
 
 ### Interactions with Existing Roles
-- With Product Managers, contributes customer evidence to priorititation and success measures.
+- With Product Managers, contributes customer evidence to prioritization and success measures.
 - With Developers, shares reproducible issue patterns and validates fixes.
 - With Project Managers, identifies operational risks and support dependencies.
 - With Release / Delivery Managers, confirms support readiness, known-issue guidance, and incident communications.
