@@ -21,16 +21,11 @@ selected lessons into owned, dated action items that feed continuous improvement
 
 ## Process documents
 
-- [Project Management Overview](docs/octoacme-project-management-overview.md)
-- [Project Initiation](docs/octoacme-project-initiation.md)
-- [Project Planning](docs/octoacme-project-planning.md)
-- [Execution & Tracking](docs/octoacme-execution-and-tracking.md)
-- [Risk Management & Communication](docs/octoacme-risks-and-communication.md)
-- [Release & Deployment](docs/octoacme-release-and-deployment.md)
-- [Retrospective & Continuous Improvement](docs/octoacme-retrospective-and-continuous-improvement.md)
-- [Roles & Personas](docs/octoacme-roles-and-personas.md)
-
----
-
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
+- [Project Management Overview](octoacme-project-management-overview.md)
+- [Project Initiation](octoacme-project-initiation.md)
+- [Project Planning](octoacme-project-planning.md)
+- [Execution & Tracking](octoacme-execution-and-tracking.md)
+- [Risk Management & Communication](octoacme-risks-and-communication.md)
+- [Release & Deployment](octoacme-release-and-deployment.md)
+- [Retrospective & Continuous Improvement](octoacme-retrospective-and-continuous-improvement.md)
+- [Roles & Personas](octoacme-roles-and-personas.md)
